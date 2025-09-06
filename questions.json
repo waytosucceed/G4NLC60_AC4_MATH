@@ -1,0 +1,32 @@
+[
+  {
+    "questionNo": "Q1",
+    "question": "Which artist is famous for tessellations?",
+    "options": ["M.C. Escher", "Picasso", "Edison", "Leonardo da Vinci"],
+    "correct": 0
+  },
+  {
+    "questionNo": "Q2",
+    "question": "Which of these shapes tessellates?",
+    "options": ["Equilateral triangle", "Circle", "Oval", "Star"],
+    "correct": 0
+  },
+  {
+    "questionNo": "Q3",
+    "question": "Which shape is found in honeycomb?",
+    "options": ["Squares", "Hexagon", "Triangle", "Pentagons"],
+    "correct": 1
+  },
+  {
+    "questionNo": "Q4",
+    "question": "Which of these is a cultural tessellation?",
+    "options": ["Mosaic art", "Clouds in the sky", "Shoe patterns", "Random rocks"],
+    "correct": 0
+  },
+  {
+    "questionNo": "Q5",
+    "question": "Why don’t pentagons tessellate?",
+    "options": ["They are even", "They leave gaps", "They are too big", "They are round"],
+    "correct": 1
+  }
+]
